@@ -85,6 +85,22 @@
       "location": "Remote",
       "isVirtual": true,
       "videoLink": "https://www.youtube.com/watch?v=CaW0M86mczg"
+    },
+    {
+      "id": "6",
+      "title": "API Lifecycle with AWS API Gateway",
+      "audience": "AWS Student Community Day Lima 2026",
+      "date": "28 November 2026",
+      "description": "Learn about the API lifecycle and the role of AWS API Gateway in this cycle",
+      "tags": [
+        "APIs",
+        "OpenAPI",
+        "AWS"
+      ],
+      "link": "https://docs.google.com/presentation/d/1fDWKzT-tuDSY_mGwFGeBVzcoEzFa0c8O/edit?usp=sharing&ouid=115619606783034852402&rtpof=true&sd=true",
+      "type": "drive",
+      "location": "FIIS - UNI",
+      "isVirtual": false
     }
   ]
 }

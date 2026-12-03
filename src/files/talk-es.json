@@ -85,6 +85,22 @@
       "location": "Remote",
       "isVirtual": true,
       "videoLink": "https://www.youtube.com/watch?v=CaW0M86mczg"
+    },
+    {
+      "id": "6",
+      "title": "Ciclo de vida de las apis con AWS API Gateway",
+      "audience": "AWS Student Community Day Lima 2026",
+      "date": "28 Noviembre 2026",
+      "description": "Descubre el ciclo de vida de las API y el papel que desempeña AWS API Gateway en dicho ciclo",
+      "tags": [
+        "APIs",
+        "OpenAPI",
+        "AWS"
+      ],
+      "link": "https://docs.google.com/presentation/d/1fDWKzT-tuDSY_mGwFGeBVzcoEzFa0c8O/edit?usp=sharing&ouid=115619606783034852402&rtpof=true&sd=true",
+      "type": "drive",
+      "location": "FIIS - UNI",
+      "isVirtual": false
     }
   ]
 }

@@ -13,7 +13,6 @@ import { useEffect, useState } from "react";
 import  WorkShowcase from "./components/work/work";
 import TalksShowcase from "./components/talks/talks";
 import CertificatesCarousel from "./components/certifications/certifications";
-import TalksCarrousel from "./components/carrousel/carrousel"
 
 import booksDataRawES from "./files/books-data-es.json";
 import booksDataRawEN from "./files/books-data-en.json";
@@ -97,7 +96,7 @@ function App() {
       >
         <Banner />
         <PresentacionCard />
-        <TalksCarrousel talks={talkData.talks} />
+        <TalksShowcase talks={talkData.talks} />
         <CertificatesCarousel certificates={certificateData.certificates} />
         <ExperienceTimeline companies={experienceData.companies}/>
         <WorkShowcase works={workData.works}/>
